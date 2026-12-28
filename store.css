@@ -1,0 +1,38 @@
+.sponsor{display:grid;grid-template-columns:1fr 1fr;min-height:min(780px,calc(100vh - 86px))}
+.sponsor-copy{padding:56px 5vw 56px var(--pad);align-self:center}
+.sponsor h1{font-size:clamp(52px,6vw,104px);line-height:1;margin:0 0 24px;-webkit-text-stroke:0}
+.partner h2,.donate h2{margin:0 0 22px}
+.intro{font-size:clamp(18px,1.4vw,22px);max-width:30em;margin-bottom:32px}
+.court{background:var(--orange);display:grid;place-items:center;padding:40px}
+.court svg{width:100%;height:auto;max-width:640px;max-height:76vh;stroke:none}
+.lines{fill:none;stroke:#080808;stroke-width:3}
+.jersey{cursor:pointer}
+.jersey path{fill:var(--orange);stroke:#080808;stroke-width:3;stroke-linejoin:round;transition:fill .2s}
+.jersey text{font:30px Sport;text-anchor:middle;fill:#080808;transition:fill .2s}
+.jersey.on path{fill:#080808}.jersey.on text{fill:#fff}
+form .cta{gap:.35em}
+.picks{border:0;padding:0;margin:0;display:grid;gap:10px}
+.picks legend{font-weight:700;padding:0;margin-bottom:12px}
+.picks label{position:relative;cursor:pointer}
+.picks input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.picks span{display:grid;place-items:center;height:60px;border:1px solid #8a8a8a;border-radius:4px;font:26px/1 Sport}
+.picks label:hover span{border-color:var(--orange)}
+.numbers{grid-template-columns:repeat(5,1fr);max-width:440px}
+.numbers input:checked+span{background:#080808;border-color:#080808;color:#fff}
+.picks input:focus-visible+span,.sponsor a:focus-visible,.sponsor button:focus-visible{outline:3px solid #080808;outline-offset:3px}
+.total{margin:30px 0 26px}.price{display:block;font:clamp(48px,5vw,80px)/1.05 Sport;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.ask{margin:24px 0 0}.ask a{text-decoration:underline;text-underline-offset:3px;font-weight:700}
+.partner{display:grid;grid-template-columns:1fr 1fr;background:#080808;color:#fff}
+.partner>img{width:100%;height:100%;max-height:760px;object-fit:cover;display:block}
+.partner>div{padding:72px var(--pad) 72px 5vw;align-self:center}.partner p{max-width:34em}
+.donate{display:grid;grid-template-columns:1fr 1fr;gap:5vw;padding:96px var(--pad) 72px;align-items:center}.donate>div>p{max-width:32em}
+.donate .total{margin-bottom:0}.donate .price{font-size:clamp(84px,11vw,180px)}
+.amounts{grid-template-columns:repeat(3,1fr);margin-bottom:26px}.amounts span{height:76px}
+.amounts input:checked+span{background:var(--orange);border-color:var(--orange)}
+.donate .cta{width:100%}
+.checkout-note{margin:0;padding:0 var(--pad) 72px;color:#555}
+.partner a:focus-visible,.partner button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media(max-width:760px){
+.sponsor,.partner,.donate{grid-template-columns:1fr}.sponsor-copy{padding:40px 6vw}.court{padding:26px 6vw}
+.partner>img{aspect-ratio:1.3;height:auto}.partner>div{padding:44px 6vw 52px}.donate{padding:52px 6vw 40px;gap:34px}.checkout-note{padding:0 6vw 48px}}
+@media(prefers-reduced-motion:reduce){.jersey path,.jersey text{transition:none}}
