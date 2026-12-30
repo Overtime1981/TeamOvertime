@@ -22,7 +22,7 @@ let playing=!calm, timer;
 function restart(){clearInterval(timer);if(playing)timer=setInterval(()=>{if(!document.hidden&&!modal.open&&!document.querySelector('#home button:hover,#home button:focus-visible'))slide(current+1)},SLIDE_SECONDS*1000)}
 function setPlaying(on){playing=on;$('#play').setAttribute('aria-label',on?'Pause slideshow':'Play slideshow');$('#play').innerHTML='<svg viewBox="0 0 24 24"><path d="'+(on?'M9 5v14M15 5v14':'M8 5v14l11-7z')+'"/></svg>';$('.content').setAttribute('aria-live',on?'off':'polite');restart()}
 $('#play').onclick=()=>setPlaying(!playing);setPlaying(playing);
-slides.forEach(s=>{new Image().src=s[0]+'.webp'});
+slides.forEach(s=>{new Image().src=s[0]+'.webp?v=20261229c'});
 const btn=(key,label)=>'<button data-open="'+key+'">'+label+'</button>';
 const topics={join:'Join the Bandits',events:'Tryouts & events',contact:'Contact us',training:'Skills training',player:'Player sponsorship',partner:'Team partnership',updates:'Tryout updates',west:'Westchester team'};
 const areas='<p>We currently run teams in Westchester, New York.</p><div class="area"><strong>Westchester</strong>'+btn('west','Ask about Westchester')+'</div><div class="area soon"><strong>New York City</strong><b>Coming soon</b></div>';
