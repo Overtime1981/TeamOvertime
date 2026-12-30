@@ -6,7 +6,7 @@ nav{gap:2.4vw}nav>*,.cta,.tag,small,article button,#panel button{font:700 14px/1
 nav>*{position:relative;padding:11px 0}nav>*:hover,footer a:hover,footer button:hover{color:var(--orange)}nav .active:after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:var(--orange)}
 .cta,#panel button{display:inline-flex;align-items:center;justify-content:center;background:var(--orange);color:#080808;padding:0 27px;height:54px;border-radius:4px;gap:10px;font-weight:700}.cta:hover,#panel button:hover{background:#ff934e}header .cta{height:46px;padding:0 22px}#menu{display:none}
 #home{position:relative;isolation:isolate;background:#070707;color:white;min-height:clamp(590px,46vw,840px);display:flex;align-items:center;padding:54px var(--pad) 98px;overflow:hidden}
-.photo,.photo:after{position:absolute;inset:0;z-index:-1}.photo{background:#070707 url(hero-player.webp?v=20261229c) center 32%/cover}.photo:after{content:'';background:linear-gradient(90deg,#050505f5,#050505a6 31%,transparent 65%),linear-gradient(0deg,#0009,transparent 30%)}
+.photo,.photo:after{position:absolute;inset:0;z-index:-1}.photo{background:#070707 url(hero-player.webp?v=20261230c) center 32%/cover}.photo:after{content:'';background:linear-gradient(90deg,#050505f5,#050505a6 31%,transparent 65%),linear-gradient(0deg,#0009,transparent 30%)}
 @media(min-width:761px){.photo.drive:after{background:linear-gradient(90deg,#0505054d,#05050573 25%,transparent 60%),linear-gradient(0deg,#0009,transparent 30%)}}
 .tag{gap:13px;letter-spacing:.16em}.tag:before{content:'';width:42px;height:3px;background:var(--orange)}
 h1,h2,h3{font:normal 1em/1 Sport;text-transform:uppercase;transform:skew(-8deg);transform-origin:bottom left;margin:0;letter-spacing:-.035em}

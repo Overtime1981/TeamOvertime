@@ -14,7 +14,7 @@ function fade(){const photo=$('.photo');if(calm||!photo.style.backgroundImage)re
 // Reserve room for the longest intro so the page doesn't jump between slides.
 function reserve(){const p=$('#intro'),now=p.textContent;p.style.minHeight='';p.style.minHeight=Math.max(...slides.map(s=>{p.textContent=s[3];return p.offsetHeight}))+'px';p.textContent=now}
 window.addEventListener('resize',reserve);document.fonts.ready.then(reserve);
-function slide(i){current=(i+3)%3;let [img,tag,title,desc,label,opens]=slides[current];fade();$('#action').textContent=label;if(opens)$('#action').dataset.open=opens;else delete $('#action').dataset.open;$('.photo').style.backgroundImage='url('+img+'.webp?v=20261229c)';$('.photo').classList.toggle('drive',current===0);$('#eyebrow').textContent=tag;$('h1').innerHTML=title;$('#intro').textContent=desc;[...$('#bars').children].forEach((el,j)=>{el.classList.toggle('active',j===current);el.setAttribute('aria-pressed',j===current)})}
+function slide(i){current=(i+3)%3;let [img,tag,title,desc,label,opens]=slides[current];fade();$('#action').textContent=label;if(opens)$('#action').dataset.open=opens;else delete $('#action').dataset.open;$('.photo').style.backgroundImage='url('+img+'.webp?v=20261230c)';$('.photo').classList.toggle('drive',current===0);$('#eyebrow').textContent=tag;$('h1').innerHTML=title;$('#intro').textContent=desc;[...$('#bars').children].forEach((el,j)=>{el.classList.toggle('active',j===current);el.setAttribute('aria-pressed',j===current)})}
 slides.forEach((s,i)=>{let b=document.createElement('button');b.setAttribute('aria-label',s[1]);b.onclick=()=>{slide(i);restart()};$('#bars').append(b)});reserve();slide(0);$('#action').onclick=()=>{if(!$('#action').dataset.open)$('#program').scrollIntoView()};$('#next').onclick=()=>{slide(current+1);restart()};$('#prev').onclick=()=>{slide(current-1);restart()};
 // Auto-play. Waits while a banner button is in use, a pop-up is open or the tab is hidden.
 const SLIDE_SECONDS=6;
@@ -22,7 +22,7 @@ let playing=!calm, timer;
 function restart(){clearInterval(timer);if(playing)timer=setInterval(()=>{if(!document.hidden&&!modal.open&&!document.querySelector('#home button:hover,#home button:focus-visible'))slide(current+1)},SLIDE_SECONDS*1000)}
 function setPlaying(on){playing=on;$('#play').setAttribute('aria-label',on?'Pause slideshow':'Play slideshow');$('#play').innerHTML='<svg viewBox="0 0 24 24"><path d="'+(on?'M9 5v14M15 5v14':'M8 5v14l11-7z')+'"/></svg>';$('.content').setAttribute('aria-live',on?'off':'polite');restart()}
 $('#play').onclick=()=>setPlaying(!playing);setPlaying(playing);
-slides.forEach(s=>{new Image().src=s[0]+'.webp?v=20261229c'});
+slides.forEach(s=>{new Image().src=s[0]+'.webp?v=20261230c'});
 const btn=(key,label)=>'<button data-open="'+key+'">'+label+'</button>';
 const topics={join:'Join the Bandits',events:'Tryouts & events',contact:'Contact us',training:'Skills training',player:'Player sponsorship',partner:'Team partnership',updates:'Tryout updates',west:'Bandits (Westchester)'};
 const areas='<p>We currently run teams in Westchester, New York.</p><div class="area"><strong>Westchester</strong>'+btn('west','Ask about Westchester')+'</div><div class="area soon"><strong>New York City</strong><b>Coming soon</b></div><div class="area soon"><strong>Detroit</strong><b>Coming soon</b></div>';
