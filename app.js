@@ -28,7 +28,10 @@ const topics={join:'Join the Bandits',events:'Tryouts & events',contact:'Contact
 const areas='<p>We currently run teams in Westchester, New York.</p><div class="area"><strong>Westchester</strong>'+btn('west','Ask about Westchester')+'</div><div class="area soon"><strong>New York City</strong><b>Coming soon</b></div><div class="area soon"><strong>Detroit</strong><b>Coming soon</b></div>';
 const sources=['Friend or family','Bandits player or parent','Coach or staff member','Social media','Google or web search','Game or tournament','Community event','Current sponsor or partner','Other'];
 // Web3Forms keys (safe to be public). Each key delivers to one inbox. An inbox without a key opens an email draft instead.
-const formKeys={'Info@TeamOvertime.org':'b2568a4b-2529-441c-aaa6-38e75bf879a0'};
+const formKeys={
+'Info@TeamOvertime.org':'b2568a4b-2529-441c-aaa6-38e75bf879a0',
+'Info@TrainOvertime.com':'9c1369a6-1229-467b-af9d-3fac883c1bf3'
+};
 async function send(form,topic){
 const button=form.querySelector('button'), status=form.querySelector('.status'), email=form.dataset.email, f=new FormData(form);
 const names={name:form.querySelector('[name=player]')?'Parent or Guardian':'Name',email:'email',player:'Player',grade:'Grade',company:'Company',source:'Heard About Us',message:'Message',botcheck:'botcheck'};
