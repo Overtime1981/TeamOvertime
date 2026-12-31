@@ -24,7 +24,7 @@ function setPlaying(on){playing=on;$('#play').setAttribute('aria-label',on?'Paus
 $('#play').onclick=()=>setPlaying(!playing);setPlaying(playing);
 slides.forEach(s=>{new Image().src=s[0]+'.webp?v=20261230c'});
 const btn=(key,label)=>'<button data-open="'+key+'">'+label+'</button>';
-const topics={join:'Join the Bandits',events:'Tryouts & events',contact:'Contact us',training:'Skills training',player:'Player sponsorship',partner:'Team partnership',updates:'Tryout updates',west:'Bandits (Westchester)'};
+const topics={join:'Join the Bandits',events:'Events',contact:'Contact us',training:'Skills training',player:'Player sponsorship',partner:'Team partnership',updates:'Tryout updates',west:'Bandits (Westchester)'};
 const areas='<p>We currently run teams in Westchester, New York.</p><div class="area"><strong>Westchester</strong>'+btn('west','Ask about Westchester')+'</div><div class="area soon"><strong>New York City</strong><b>Coming soon</b></div><div class="area soon"><strong>Detroit</strong><b>Coming soon</b></div>';
 const sources=['Friend or family','Bandits player or parent','Coach or staff member','Social media','Google or web search','Game or tournament','Community event','Current sponsor or partner','Other'];
 // Web3Forms keys (safe to be public). Each key delivers to one inbox. An inbox without a key opens an email draft instead.
@@ -47,7 +47,7 @@ const done=document.createElement('p');done.className='sent';done.tabIndex=-1;do
 function openBox(key){
 let body='';
 if(key==='join')body=areas;
-else if(key==='events')body='<p>Westchester tryout dates for the next season haven’t been announced. Ask the club to email you when registration opens.</p>'+btn('updates','Request updates')+'<details><summary>Past tryouts · 2026</summary><p>Both sessions took place at The School of the Holy Child, 2225 Westchester Ave, Rye, NY. The fee was $25 per player.</p><p><b>August 15 · Fall / Winter</b><br>Grades 6–10, 9–11 AM</p><p><b>February 28 · Spring</b><br>Grades 5–7, 9–10:30 AM<br>Grades 8–11, 10:30 AM–noon</p></details>';
+else if(key==='events')body='<p>Westchester tryout dates for the upcoming season haven’t been announced. Ask the club to email you when registration opens.</p>'+btn('updates','Request updates')+'<details><summary>Past tryouts · 2026</summary><p>Both sessions took place at The School of the Holy Child, 2225 Westchester Ave, Rye, NY. The fee was $25 per player.</p><p><b>August 15 · Fall / Winter</b><br>Grades 6–10, 9–11 AM</p><p><b>February 28 · Spring</b><br>Grades 5–7, 9–10:30 AM<br>Grades 8–11, 10:30 AM–noon</p></details>';
 else{
 let sports=['west','updates','training'].includes(key);
 const email=key==='training'?'Info@TrainOvertime.com':'Info@TeamOvertime.org', direct=!!formKeys[email];
