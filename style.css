@@ -30,3 +30,6 @@ header{height:70px}.brand img{width:49px}.brand{font-size:11px;gap:4px}.brand b{
 @media(max-width:370px){.actions .cta{font-size:10px;padding:0 9px}header .cta{font-size:10px}.facts svg{width:23px}}
 .outlined{white-space:nowrap;font-weight:inherit;color:#fff;-webkit-text-stroke:.11em #080808;paint-order:stroke fill;letter-spacing:.005em}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.badges{display:none}.duo .badges{display:flex;position:absolute;right:var(--pad);top:0;bottom:0;width:46%;align-items:center;justify-content:center;gap:clamp(24px,3.4vw,60px)}.badges img{height:clamp(230px,23vw,380px);width:auto;mix-blend-mode:screen;animation:badge .9s .15s ease-out both}.badges img+img{height:clamp(150px,15vw,250px);animation-delay:.35s}.duo .photo:after{background:linear-gradient(90deg,#050505f5,#050505d1 45%,#050505c4)}@keyframes badge{from{opacity:0}}
+@media(max-width:760px){.duo .badges{left:0;right:0;width:auto;top:52px;bottom:auto;gap:7vw}.badges img{height:min(48vw,200px)}.badges img+img{height:min(29vw,122px)}.duo .photo:after{background:linear-gradient(0deg,#070707 38%,#070707c7 60%)}}
+@media(prefers-reduced-motion:reduce){.badges img{animation:none}}
